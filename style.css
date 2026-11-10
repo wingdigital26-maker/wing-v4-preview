@@ -6,11 +6,10 @@
 @media(max-width:820px){.frame-block[data-piece-state=frame]{background:linear-gradient(180deg,#f4f5f800 0,#f4f5f8e0 var(--space-8),#f4f5f8e0 calc(100% - var(--space-8)),#f4f5f800 100%)}}
 /* headings that run straight into a paragraph get breathing room */
 @media(max-width:820px){.frame-block h2+p:not(.lead),.frame-block h2+ul,.frame-block h2+ol{margin-top:var(--space-4)}}
-/* thanks page: clear stage for the piece above the message, centred under the nav */
-@media(max-width:820px){.contact-head.thanks-head{padding-top:calc(var(--nav-h) + 15rem)}}
+/* thanks page: clear stage for the piece above the message, centred under the nav; the message then slides over it on a soft veil */
+@media(max-width:820px){.contact-head.thanks-head{padding-top:calc(var(--nav-h) + 15rem);position:relative;z-index:1;background:linear-gradient(180deg,#f0f2f500 0,#f0f2f500 calc(var(--nav-h) + 11.5rem),#f0f2f5eb calc(var(--nav-h) + 14rem))}}
 /* thanks page nav: the quiet Contact link is a plain text link, not a boxed button */
 #nav .nav-cta--quiet{border:0;background:none;color:inherit}
-@media(max-width:820px){.contact-head.thanks-head{padding-top:calc(var(--nav-h) + 13rem);position:relative;z-index:1}.thanks-head .column{padding-top:var(--space-6);background:linear-gradient(180deg,#f0f2f500 0,#f0f2f5eb var(--space-6))}}
 /* nav on phones: logo, call icon, CTA and menu button all fit inside the gutters (the row was wider than the screen and the menu button was clipped at 360) */
 @media(max-width:430px){#nav .wrap{padding:0 var(--space-4);gap:var(--space-2)}#nav .logo{gap:var(--space-2);margin-right:0}#nav .nav-cta{padding:0 .625rem}}
 @media(max-width:374px){#nav .wrap{padding:0 var(--space-3);gap:var(--space-1)}}

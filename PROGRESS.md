@@ -8,9 +8,12 @@ Screens: mobile-shots/ (page-before.png, page-after.png at 375 wide; desktop/ ho
 - Automated audit at 375: no horizontal overflow, no tap targets under 44px, no body text under 14px on any page.
 - Round 1 CSS appended to style.css under "phone fixes (fix/mobile)": home hero collision, reading-block veil over 3D piece, h2+p gap, thanks stage, thanks nav link.
 
+- Round 2: nav fits inside the gutters from 320 to 430 wide, small-phone h1 step-down, blog article veil, headers above the 3D stage, thanks veil moved to the header.
+- Verified at 320, 360, 375, 390 wide (no overflow, no clipped menu button, no small tap targets) and at 375x667. Menu, FAQ, form validation and tel links checked. After shots saved for all 41 pages, phone and desktop.
+
 ## Next
-- Verify round 1 at 375x667, 360, 390 and desktop 1440; tune.
-- After shots for every page, commit, push fix/mobile.
+- Jack reviews http://localhost:4989 on a phone-width window. Nothing is live until fix/mobile is merged into main.
+- Optional later: bump the style.css?v= cache string in the HTML when merging.
 
 ## Resume step
-Run the server, open http://127.0.0.1:4989/index.html at 375 wide, compare with mobile-shots/index-before.png, continue from "Next".
+Nothing in flight. To recheck: start the server, open any page at 375 wide, compare with mobile-shots/<page>-before.png and <page>-after.png.
