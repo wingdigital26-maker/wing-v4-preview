@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="style.css?v=b8ba9193">
 <link rel="stylesheet" href="assets/pages/legal.css?v=4e85c74a">
 <script src="assets/analytics.js?v=2bcea7f8" defer></script>
+<script src="assets/consent.js?v=1" defer></script>
 </head>
 <body>
 
@@ -53,7 +54,7 @@
 
 <header class="page-head legal-head" data-piece-state="frame" aria-labelledby="h-top">
   <div class="column legal-measure" data-piece-column>
-    <span class="lbl" data-piece-avoid>Privacy &middot; Updated 7 September 2026</span>
+    <span class="lbl" data-piece-avoid>Privacy &middot; Updated 13 December 2026</span>
     <h1 id="h-top" data-piece-avoid>What we collect, and what we do not.</h1>
     <p class="lead" data-piece-avoid>This describes how this website actually behaves. If a line here does not match what the site does, the line is wrong and we want to know.</p>
   </div>
@@ -62,20 +63,21 @@
 <section class="frame-block legal-body" id="content" tabindex="-1" data-piece-state="frame" aria-labelledby="h-top">
   <div class="column legal-measure" data-piece-column>
 
-    <h2>This site sets no cookies</h2>
-    <p>There are no advertising cookies, no tracking pixels, and no third party trackers on this website. Most privacy policies open by explaining the cookies they use. We do not have any to explain.</p>
+    <h2>Cookies and ad tags only load if you accept</h2>
+    <p>When you first visit, a banner asks you to accept or decline. Decline is as easy as Accept. Until you press Accept, no cookie is set, no advertising or analytics tag loads, and nothing about your visit is sent to us or anyone else. Your choice is remembered in your browser for 12 months. You can change it any time with the button at the bottom of this page.</p>
+    <p>If you accept, these may load: the Meta (Facebook) Pixel and the Google Ads tag, so we can show our ads to people who have visited this site; and Google Analytics, so we can see which pages people read. Those companies receive your visit and may set their own cookies. See <a class="tlink" href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's policy</a> and <a class="tlink" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's policy</a>. No ad tag is switched on until we have an ad account set up for it.</p>
+
+    <h2>Which companies visit this site</h2>
+    <p>If you accept, our own server also notes which business network your visit came from, for example a company's office internet connection, so we can follow up with businesses that looked at our work. This is company level only. We turn the connection's network owner into a company name using free public network records. We drop home internet providers such as Spectrum, AT&amp;T and Comcast, so we do not keep those at all. We do not identify people, we do not set an id on your browser, and we do not fingerprint your device. We keep the page you opened, the site you came from, and the company name. The raw IP address is deleted after 30 days; only the company name and page counts remain.</p>
 
     <h2>Three things are stored in your browser</h2>
-    <p>All three stay on your device, are readable only by this site, and are never transmitted anywhere:</p>
+    <p>All three stay on your device, are readable only by this site, and are never transmitted anywhere. A fourth item, your cookie choice, is stored the same way:</p>
     <ul>
       <li><b>A sound preference.</b> If you turn sound on, that choice is remembered so you do not have to set it every visit.</li>
       <li><b>An intro flag.</b> So the opening animation plays once and not again on every page you open in the same visit.</li>
       <li><b>The position of the 3D logo.</b> Kept for a few seconds so it carries over smoothly when you move from one page to the next.</li>
     </ul>
-    <p>Clearing your browser storage removes all three. Nothing breaks if you do.</p>
-
-    <h2>If analytics is switched on</h2>
-    <p>We may add website analytics so we can see which pages people read. If and when that happens, it will not load until you accept it, a banner will ask you first, and declining means nothing loads at all. Your choice is remembered in your browser. As this page was last updated, analytics was not enabled.</p>
+    <p>Clearing your browser storage removes all of them. Nothing breaks if you do.</p>
 
     <h2>The contact form</h2>
     <p>The form asks for your name, your business name if you have one, your email address, your phone number, and a short description of your business. That is all it asks for and all we want.</p>
@@ -90,6 +92,9 @@
 
     <h2>Client work shown on this site</h2>
     <p>Screenshots of client websites and client dashboards appear here with those clients' agreement. Where a dashboard shows a list of businesses, only totals and categories are shown. Individual company names, addresses and contact details from a client's prospect list are private to that client and are not published here.</p>
+
+    <h2>Change your cookie choice</h2>
+    <p><button type="button" onclick="WingConsent&amp;&amp;WingConsent.reopen()" style="min-height:44px;padding:0 18px;border-radius:8px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;cursor:pointer">Open cookie choices</button></p>
 
     <h2>Asking us to delete something</h2>
     <p>If you have sent us an enquiry and want it deleted, ask through the <a class="tlink" href="contact.html">contact page</a> and we will remove it from the inbox and confirm. There is no account to close and no profile to erase, because we did not build one.</p>

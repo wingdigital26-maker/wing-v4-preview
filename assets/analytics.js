@@ -1,7 +1,6 @@
 /* Wing Digital tracking layer -- tier 1 (free, no call-tracking numbers).
  *
- * ONE THING TO DO: paste the GA4 measurement id on the next line.
- * Until it is filled in, nothing loads and nothing is sent. No errors either.
+ * GA4 id lives in consent.js. Nothing is sent until the visitor accepts.
  *
  * What it records:
  *   call_click   -- someone tapped a tel: link (which number, which page, which control)
@@ -14,23 +13,10 @@
 (function () {
   'use strict';
 
-  var GA4_ID = ''; // <-- e.g. 'G-XXXXXXXXXX'
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { window.dataLayer.push(arguments); }
-  window.gtag = window.gtag || gtag;
-
-  if (GA4_ID) {
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA4_ID);
-    document.head.appendChild(s);
-    gtag('js', new Date());
-    gtag('config', GA4_ID);
-  }
+  // GA4 is loaded by consent.js, and only after the visitor accepts. Paste the id there.
 
   function send(name, params) {
-    if (GA4_ID) gtag('event', name, params);
+    if (window.__wdGtag && window.gtag) window.gtag('event', name, params);
   }
 
   // Delegated so it covers links added later, and every page shape.
