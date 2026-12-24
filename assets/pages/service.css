@@ -34,3 +34,12 @@
 @media(min-width:720px){.sv-list{grid-template-columns:1fr 1fr}.sv-next{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.sv-head{padding-bottom:var(--space-8)}.sv-head-in{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-7)}}
 @media(max-width:420px){.sv-cta .btn{width:100%;text-align:center}.sv-table th,.sv-table td{padding-right:var(--space-2);font-size:.9375rem}}
+.article-body .sv-bars{margin:var(--space-6) 0;padding:var(--space-5)}
+.article-body .sv-bars figcaption{padding:0;color:var(--muted);font-size:var(--step--1);line-height:1.5;margin-bottom:var(--space-3)}
+.sv-bars dl{margin:0;display:grid;gap:var(--space-3)}
+.sv-bars dl>div{display:grid;grid-template-columns:minmax(6.5em,1fr) 4fr;gap:var(--space-3);align-items:center}
+.sv-bars dt{font-size:var(--step--1)}
+.sv-bars dd{margin:0;display:flex;align-items:center;gap:var(--space-2)}
+.sv-bars i{height:28px;background:var(--blue);border-radius:0 4px 4px 0;flex:none}
+.sv-bars b{font-variant-numeric:tabular-nums}
+.article-body .sv-tablewrap{margin:var(--space-5) 0}
