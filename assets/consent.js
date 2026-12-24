@@ -130,9 +130,14 @@
     var c = read();
     if (c === 'granted') { loadTags(); return; }
     if (c === 'denied') return;
-    /* Show after the page has finished loading so it never competes with first paint. */
-    var go = function () { if (window.requestIdleCallback) window.requestIdleCallback(show, { timeout: 1500 }); else setTimeout(show, 800); };
-    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+    /* Jack 12-23: never ask in the first 10 seconds on the site. The clock starts at the first
+       page of the visit and carries over from page to page (sessionStorage, this tab only). */
+    var WAIT = 10000, KEY_T = 'wd_first_seen', first = Date.now();
+    try {
+      var saved = parseInt(sessionStorage.getItem(KEY_T), 10);
+      if (saved > 0 && saved <= first) first = saved; else sessionStorage.setItem(KEY_T, String(first));
+    } catch (e) {}
+    setTimeout(function () { if (!read()) show(); }, Math.max(1500, WAIT - (Date.now() - first)));
   }
   start();
 })();
