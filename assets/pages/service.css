@@ -43,3 +43,5 @@
 .sv-bars i{height:28px;background:var(--blue);border-radius:0 4px 4px 0;flex:none}
 .sv-bars b{font-variant-numeric:tabular-nums}
 .article-body .sv-tablewrap{margin:var(--space-5) 0}
+.sv-words .sv-table th,.sv-words .sv-table td{text-align:left;padding-right:16px;font-variant-numeric:normal}
+.sv-words .sv-table th:last-child,.sv-words .sv-table td:last-child{padding-right:0}
